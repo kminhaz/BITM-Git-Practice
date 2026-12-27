@@ -1,2 +1,2 @@
 def calculate_bill():
-    pass
+    print("bill")
